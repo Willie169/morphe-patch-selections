@@ -2,7 +2,7 @@
 
 This repo contains my patch selections for [Morphe Patches](https://github.com/MorpheApp/morphe-patches).
 
-### Usage - Except GBoard
+### Usage
 
 1. Install Morphe according to guides in [Morphe Patches](https://github.com/MorpheApp/morphe-patches).
 2. Add the following sources with deep links or manually:
