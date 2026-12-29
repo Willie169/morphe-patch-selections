@@ -4,7 +4,7 @@ This repo contains my patch selections for [Morphe Patches](https://github.com/M
 
 ### Usage
 
-1. Install Morphe according to guides in [Morphe Patches](https://github.com/MorpheApp/morphe-patches).
+1. Install Morphe according to guides in [Morphe Patches](https://github.com/MorpheApp/morphe-patches). The last tested version by the author is v2.13.0.
 2. Add the following sources with deep links or manually:
   - [adobo](https://github.com/jkennethcarino/adobo): [deep link](https://morphe.software/add-source?github=jkennethcarino/adobo)
   - [Gboard-patches](https://github.com/jasonwu1994/Gboard-patches): [deep link](https://morphe.software/add-source?github=jasonwu1994/Gboard-patches)
@@ -14,7 +14,7 @@ This repo contains my patch selections for [Morphe Patches](https://github.com/M
 3. Download [`morphe_all_selections.json`](https://raw.githubusercontent.com/Willie169/morphe-patch-selections/refs/heads/main/morphe_all_selections.json) from this repo.
 4. In Morphe, go to Settings > Advanced and enable Expert mode.
 5. In Morphe, go to System > Patch selections and Import the downloaded `morphe_all_selections.json`.
-6. Obtain original APKs. Refer to [Apps](#apps) for currently contained apps and the source I obtained it in my last patch.
+6. Obtain original APKs. Refer to [Apps](#apps) for currently contained apps, the source I obtained it in my last patch, and remarks.
   * Original APKs may be downloaded from [APKPure](https://apkpure.com), [APKMirror](https://www.apkmirror.com), etc. Make sure to:
     * match your device architechture: universal or your device architechture, typically
       + arm64 or arm64-v8a for mordern phones,
@@ -26,8 +26,7 @@ This repo contains my patch selections for [Morphe Patches](https://github.com/M
       + Apps marked nodpi or not marked with any DPI-related info at all are meant for all devices.
       + Apps marked with dpi or dpi range are meant for specific DPIs only. You may use it if you know your device's DPI. Apps marked with 120-640dpi are typically ok for most devices.
   - Original APKs may be obtained by installing the app from Google Play or Aurora Store and letting Morphe extract from it.
-7. Download app specific resources:
-  - Earphone Alarm (`com.wixsite.ut_app.utalarm`) (deprecated): Download [earphone_alarm_host.txt](https://github.com/Willie169/morphe-patch-selections/raw/refs/heads/main/earphone_alarm_host.txt) and put it to `/storage/emulated/0/Download/`.
+7. Download app specific resources according to [App Specific Resources](#app-specific-resources).
 8. Patch apps.
 
 ### Apps
@@ -40,5 +39,11 @@ Apps contained and the source I obtained it in my last patch are listed below. T
 - [RAR (`com.rarlab.rar`) (deprecated)](https://apkpure.com/rar-extractor-manager/com.rarlab.rar)
 - [Earphone Alarm (`com.wixsite.ut_app.utalarm`) (deprecated)](https://apkpure.com/earphone-alarm/com.wixsite.ut_app.utalarm): Remove Internet Permission and Disable Telemetry is not used because doing so will cause crashes, and thus connections to Google may still occur. You may use VPN app such as Rethink to block its internet connections.
 
-For more patches, you may refer to [Morphe Community Patches](https://morphe-patches.software).
+### App Specific Resources
+
+- Earphone Alarm (`com.wixsite.ut_app.utalarm`) (deprecated): Download [earphone_alarm_host.txt](https://github.com/Willie169/morphe-patch-selections/raw/refs/heads/main/earphone_alarm_host.txt) and put it to `/storage/emulated/0/Download/`.
+
+### More Patches
+
+For more patches, check out [Morphe Community Patches](https://morphe-patches.software).
 
