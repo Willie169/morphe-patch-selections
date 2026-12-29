@@ -6,11 +6,11 @@ This repo contains my patch selections for [Morphe Patches](https://github.com/M
 
 1. Install Morphe according to guides in [Morphe Patches](https://github.com/MorpheApp/morphe-patches). The last tested version by the author is v2.13.0.
 2. Add the following sources with deep links or manually:
-  - [adobo](https://github.com/jkennethcarino/adobo): [deep link](https://morphe.software/add-source?github=jkennethcarino/adobo)
-  - [Gboard-patches](https://github.com/jasonwu1994/Gboard-patches): [deep link](https://morphe.software/add-source?github=jasonwu1994/Gboard-patches)
-  - [Morning-Entree-Patches](https://github.com/Entree3k/Morning-Entree-Patches): [deep link](https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches)
-  - [morphe-patches](https://github.com/bearinmindcat/morphe-patches): [deep link](https://morphe.software/add-source?github=bearinmindcat/morphe-patches)
-  - [Nai64Patches](https://github.com/Nai64/Nai64Patches): [deep link](https://morphe.software/add-source?github=Nai64/Nai64Patches)
+    - [adobo](https://github.com/jkennethcarino/adobo): [deep link](https://morphe.software/add-source?github=jkennethcarino/adobo)
+    - [Gboard-patches](https://github.com/jasonwu1994/Gboard-patches): [deep link](https://morphe.software/add-source?github=jasonwu1994/Gboard-patches)
+    - [Morning-Entree-Patches](https://github.com/Entree3k/Morning-Entree-Patches): [deep link](https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches)
+    - [morphe-patches](https://github.com/bearinmindcat/morphe-patches): [deep link](https://morphe.software/add-source?github=bearinmindcat/morphe-patches)
+    - [Nai64Patches](https://github.com/Nai64/Nai64Patches): [deep link](https://morphe.software/add-source?github=Nai64/Nai64Patches)
 3. Download [`morphe_all_selections.json`](https://raw.githubusercontent.com/Willie169/morphe-patch-selections/refs/heads/main/morphe_all_selections.json) from this repo.
 4. In Morphe, go to Settings > Advanced and enable Expert mode.
 5. In Morphe, go to System > Patch selections and Import the downloaded `morphe_all_selections.json`.
