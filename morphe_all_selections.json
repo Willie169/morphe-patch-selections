@@ -1,11 +1,11 @@
 {
-    "exportDate": "2026-12-29T20:00:59.513489",
+    "exportDate": "2026-12-30T01:49:55.418785",
     "bundles": [
         {
             "bundleUid": -2022538238,
             "bundleName": "Nai's Patches",
             "bundleSource": "https://raw.githubusercontent.com/Nai64/Nai64Patches/main/patches-bundle.json",
-            "exportDate": "2026-12-29T20:00:59.513489",
+            "exportDate": "2026-12-30T01:49:55.418785",
             "selections": {
                 "com.arlosoft.macrodroid": [
                     "Disable Firebase Auto-Init",
@@ -27,7 +27,7 @@
             "bundleUid": -801909421,
             "bundleName": "Morning Entree Patches",
             "bundleSource": "https://raw.githubusercontent.com/Entree3k/Morning-Entree-Patches/main/patches-bundle.json",
-            "exportDate": "2026-12-29T20:00:59.513489",
+            "exportDate": "2026-12-30T01:49:55.418785",
             "selections": {
                 "com.arlosoft.macrodroid": [
                     "Enable Premium"
@@ -52,7 +52,7 @@
             "bundleUid": -574526183,
             "bundleName": "Adobo",
             "bundleSource": "https://raw.githubusercontent.com/jkennethcarino/adobo/main/patches-bundle.json",
-            "exportDate": "2026-12-29T20:00:59.513489",
+            "exportDate": "2026-12-30T01:49:55.418785",
             "selections": {
                 "app.morphe.android.youtube": [
                     "Deactivate Firebase Analytics",
@@ -97,7 +97,7 @@
             "bundleUid": -346284169,
             "bundleName": "bearinmind patches",
             "bundleSource": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/patches-bundle.json",
-            "exportDate": "2026-12-29T20:00:59.513489",
+            "exportDate": "2026-12-30T01:49:55.418785",
             "selections": {
                 "org.ungoogled.android.apps.maps.microg": [
                     "120 refresh rate",
@@ -147,7 +147,7 @@
             "bundleUid": 0,
             "bundleName": "Morphe Patches",
             "bundleSource": "api",
-            "exportDate": "2026-12-29T20:00:59.513489",
+            "exportDate": "2026-12-30T01:49:55.418785",
             "selections": {
                 "app.morphe.android.youtube": [
                     "AI channel filter",
@@ -313,7 +313,7 @@
             "bundleUid": 1387919331,
             "bundleName": "Gboard Patches",
             "bundleSource": "https://raw.githubusercontent.com/jasonwu1994/Gboard-patches/main/patches-bundle.json",
-            "exportDate": "2026-12-29T20:00:59.513489",
+            "exportDate": "2026-12-30T01:49:55.418785",
             "selections": {
                 "com.google.android.inputmethod.latin": [
                     "Advanced Voice Typing",
