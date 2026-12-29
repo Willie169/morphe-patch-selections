@@ -7,15 +7,14 @@ This repo contains my patch selections for [Morphe Patches](https://github.com/M
 1. Install Morphe according to guides in [Morphe Patches](https://github.com/MorpheApp/morphe-patches).
 2. Add the following sources with deep links or manually:
   - [adobo](https://github.com/jkennethcarino/adobo): [deep link](https://morphe.software/add-source?github=jkennethcarino/adobo)
+  - [Gboard-patches](https://github.com/jasonwu1994/Gboard-patches): [deep link](https://morphe.software/add-source?github=jasonwu1994/Gboard-patches)
   - [Morning-Entree-Patches](https://github.com/Entree3k/Morning-Entree-Patches): [deep link](https://morphe.software/add-source?github=Entree3k/Morning-Entree-Patches)
+  - [morphe-patches](https://github.com/bearinmindcat/morphe-patches): [deep link](https://morphe.software/add-source?github=bearinmindcat/morphe-patches)
   - [Nai64Patches](https://github.com/Nai64/Nai64Patches): [deep link](https://morphe.software/add-source?github=Nai64/Nai64Patches)
-3. Download [`morphe_all_selections.json`](https://raw.githubusercontent.com/Willie169/morphe-patch-selections/refs/heads/main/morphe_all_selections.json) from this repo. Only patch selections for the following apps in it are actively maintained
-  - MacroDroid (`com.arlosoft.macrodroid`)
-  - Gboard (`com.google.android.inputmethod`)
-  - YouTube (`com.google.android.youtube`)
+3. Download [`morphe_all_selections.json`](https://raw.githubusercontent.com/Willie169/morphe-patch-selections/refs/heads/main/morphe_all_selections.json) from this repo.
 4. In Morphe, go to Settings > Advanced and enable Expert mode.
 5. In Morphe, go to System > Patch selections and Import the downloaded `morphe_all_selections.json`.
-6. Obtain original APKs.
+6. Obtain original APKs. Refer to [Apps](#apps) for currently contained apps and the source I obtained it in my last patch.
   * Original APKs may be downloaded from [APKPure](https://apkpure.com), [APKMirror](https://www.apkmirror.com), etc. Make sure to:
     * match your device architechture: universal or your device architechture, typically
       + arm64 or arm64-v8a for mordern phones,
@@ -34,8 +33,15 @@ This repo contains my patch selections for [Morphe Patches](https://github.com/M
   - Package name of MacroDroid is not changed because many functionalities of it rely on it. You have to export data and uninstall the original MacroDroid and then install the patched one and import data to use it. You have to exclude MacroDroid from being updated by other app managers such as Google Play and Obtainium.
   - Remove Internet Permission is not used for Gboard because keyboards of many languages need to download additional resources in the initial setup.
   - Remove Internet Permission and Disable Telemetry is not used for Earphone Alarm because doing so will cause crashes, and thus connections to Google may still occur.
-  - Remove Internet Permission is not used for CalcES because doing so will cause crashes, and thus connections to Google may still occur.
   - Remove Internet Permission and Block ads, trackers, and analytics is not used for MacroDroid because doing so will cause crashes or fails when patching, and thus connections to Google will still occur.
+
+### Apps
+
+Currently contained apps and the source I obtained it in my last patch are:
+- [YouTube (`com.google.android.youtube`)](https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download)
+- [GBoard (`com.google.android.inputmethod.latin`)](https://www.apkmirror.com/apk/google-inc/gboard/gboard-the-google-keyboard-18-8-4-1022711984-release/gboard-the-google-keyboard-18-8-4-1022711984-release-arm64-v8a-3-android-apk-download)
+- MacroDroid
+
 
 For more patches, you may refer to [Morphe Community Patches](https://morphe-patches.software).
 
