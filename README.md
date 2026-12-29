@@ -2,7 +2,7 @@
 
 This repo contains my patch selections for [Morphe Patches](https://github.com/MorpheApp/morphe-patches).
 
-### Usage
+### Usage - Except GBoard
 
 1. Install Morphe according to guides in [Morphe Patches](https://github.com/MorpheApp/morphe-patches).
 2. Add the following sources with deep links or manually:
@@ -31,7 +31,7 @@ This repo contains my patch selections for [Morphe Patches](https://github.com/M
 8. Patch apps.
 9. Read the following notices:
   - Package name of MacroDroid is not changed because many functionalities of it rely on it. You have to export data and uninstall the original MacroDroid and then install the patched one and import data to use it. You have to exclude MacroDroid from being updated by other app managers such as Google Play and Obtainium.
-  - Remove Internet Permission is not used for Gboard because keyboards of many languages need to download additional resources in the initial setup.
+  - Remove Internet Permission and similar patches are not used for Gboard because keyboards of many languages need to download additional resources in the initial setup.
   - Remove Internet Permission and Disable Telemetry is not used for Earphone Alarm because doing so will cause crashes, and thus connections to Google may still occur.
   - Remove Internet Permission and Block ads, trackers, and analytics is not used for MacroDroid because doing so will cause crashes or fails when patching, and thus connections to Google will still occur.
 
@@ -39,7 +39,7 @@ This repo contains my patch selections for [Morphe Patches](https://github.com/M
 
 Currently contained apps and the source I obtained it in my last patch are:
 - [YouTube (`com.google.android.youtube`)](https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download)
-- [GBoard (`com.google.android.inputmethod.latin`)](https://www.apkmirror.com/apk/google-inc/gboard/gboard-the-google-keyboard-18-8-4-1022711984-release/gboard-the-google-keyboard-18-8-4-1022711984-release-arm64-v8a-3-android-apk-download)
+- [GBoard (`com.google.android.inputmethod.latin`)](https://www.apkmirror.com/apk/google-inc/gboard/gboard-the-google-keyboard-18-8-3-1022711984-release/gboard-the-google-keyboard-18-8-3-1022711984-release-arm64-v8a-2-android-apk-download): As of 2026/12/29, exactly version 18-8-3-1022711984 is likely required. Any newer version will fail.
 - MacroDroid
 
 
